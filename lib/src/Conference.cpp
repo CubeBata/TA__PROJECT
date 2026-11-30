@@ -115,3 +115,35 @@ bool Conference::find_conference(size_t id)
     return this->conferences.find(id) != this->conferences.end();
 }
 
+bool Conference::checkIn(size_t badge_id, bool message) {
+    if (this->find_competitors(badge_id)) {
+        this->attended_users.insert(badge_id);
+        if (message)std::cout << "[Attended] Badge " << badge_id << " checked in!\n";
+        return true;
+    } else {
+        if (message)std::cout << "[Error] Badge not found!\n";
+        return false;
+    }
+}
+
+str Conference::getCertificate(size_t badge_id)
+{
+    str result;
+    if (this->attended_users.find(badge_id) != this->attended_users.end())
+    {
+        result += "=== CERTIFICATE ===\n"
+        "Conference: "+ this->name + "\n"
+        "Badge ID: " + std::to_string(badge_id) + 
+        " (" + competitors[badge_id] + ")\n"
+        "===================\n";
+    }
+    else
+    {
+        result += "[Denied] No attendance mark for badge " + std::to_string(badge_id) + "!\n";
+    }
+    return result;
+}
+
+size_t Conference::getId() {
+    return this->id;
+}

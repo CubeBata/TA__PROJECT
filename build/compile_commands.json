@@ -7,12 +7,6 @@
 },
 {
   "directory": "E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib",
-  "command": "C:/w64devkit/bin/g++.exe  @CMakeFiles/System_Booking_lib.dir/includes_CXX.rsp -O3 -DNDEBUG -o CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj -c E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp",
-  "file": "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp",
-  "output": "lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj"
-},
-{
-  "directory": "E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib",
   "command": "C:/w64devkit/bin/g++.exe  @CMakeFiles/System_Booking_lib.dir/includes_CXX.rsp -O3 -DNDEBUG -o CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj -c E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Conference.cpp",
   "file": "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Conference.cpp",
   "output": "lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj"

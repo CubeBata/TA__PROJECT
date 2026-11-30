@@ -72,26 +72,11 @@ include lib/CMakeFiles/System_Booking_lib.dir/flags.make
 lib/CMakeFiles/System_Booking_lib.dir/codegen:
 .PHONY : lib/CMakeFiles/System_Booking_lib.dir/codegen
 
-lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/flags.make
-lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/includes_CXX.rsp
-lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj: E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp
-lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj"
-	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && C:/w64devkit/bin/g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj -MF CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj.d -o CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj -c E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp
-
-lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/System_Booking_lib.dir/src/Book.cpp.i"
-	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && C:/w64devkit/bin/g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp > CMakeFiles/System_Booking_lib.dir/src/Book.cpp.i
-
-lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/System_Booking_lib.dir/src/Book.cpp.s"
-	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && C:/w64devkit/bin/g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp -o CMakeFiles/System_Booking_lib.dir/src/Book.cpp.s
-
 lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/flags.make
 lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/includes_CXX.rsp
 lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj: E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Conference.cpp
 lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj"
 	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && C:/w64devkit/bin/g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj -MF CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj.d -o CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj -c E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Conference.cpp
 
 lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.i: cmake_force
@@ -106,7 +91,7 @@ lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj: lib/CMakeFiles/System_Bo
 lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/includes_CXX.rsp
 lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj: E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Date.cpp
 lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj"
 	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && C:/w64devkit/bin/g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj -MF CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj.d -o CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj -c E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Date.cpp
 
 lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.i: cmake_force
@@ -121,7 +106,7 @@ lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj: lib/CMakeFiles/Syst
 lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/includes_CXX.rsp
 lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj: E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Libraries.cpp
 lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj"
 	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && C:/w64devkit/bin/g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj -MF CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj.d -o CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj -c E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Libraries.cpp
 
 lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.i: cmake_force
@@ -136,7 +121,7 @@ lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj: lib/CMakeFiles/System_Bo
 lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/includes_CXX.rsp
 lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj: E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/User.cpp
 lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj: lib/CMakeFiles/System_Booking_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj"
 	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && C:/w64devkit/bin/g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj -MF CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj.d -o CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj -c E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/User.cpp
 
 lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.i: cmake_force
@@ -149,7 +134,6 @@ lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.s: cmake_force
 
 # Object files for target System_Booking_lib
 System_Booking_lib_OBJECTS = \
-"CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj" \
 "CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj" \
 "CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj" \
 "CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj" \
@@ -158,14 +142,13 @@ System_Booking_lib_OBJECTS = \
 # External object files for target System_Booking_lib
 System_Booking_lib_EXTERNAL_OBJECTS =
 
-lib/libSystem_Booking_lib.a: lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj
 lib/libSystem_Booking_lib.a: lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj
 lib/libSystem_Booking_lib.a: lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj
 lib/libSystem_Booking_lib.a: lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj
 lib/libSystem_Booking_lib.a: lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj
 lib/libSystem_Booking_lib.a: lib/CMakeFiles/System_Booking_lib.dir/build.make
 lib/libSystem_Booking_lib.a: lib/CMakeFiles/System_Booking_lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX static library libSystem_Booking_lib.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=E:/OWN/College/3-cource/TA/Practic/Project_TA/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX static library libSystem_Booking_lib.a"
 	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && $(CMAKE_COMMAND) -P CMakeFiles/System_Booking_lib.dir/cmake_clean_target.cmake
 	cd E:/OWN/College/3-cource/TA/Practic/Project_TA/build/lib && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/System_Booking_lib.dir/link.txt --verbose=$(VERBOSE)
 

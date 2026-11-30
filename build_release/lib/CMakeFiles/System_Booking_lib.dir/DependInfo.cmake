@@ -8,7 +8,6 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj.d"
   "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Conference.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj.d"
   "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Date.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj.d"
   "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Libraries.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj.d"

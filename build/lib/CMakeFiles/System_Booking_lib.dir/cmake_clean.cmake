@@ -1,6 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj"
-  "CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj.d"
   "CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj"
   "CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj.d"
   "CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj"

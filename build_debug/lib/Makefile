@@ -129,30 +129,6 @@ System_Booking_lib/fast:
 	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/build
 .PHONY : System_Booking_lib/fast
 
-src/Book.obj: src/Book.cpp.obj
-.PHONY : src/Book.obj
-
-# target to build an object file
-src/Book.cpp.obj:
-	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj
-.PHONY : src/Book.cpp.obj
-
-src/Book.i: src/Book.cpp.i
-.PHONY : src/Book.i
-
-# target to preprocess a source file
-src/Book.cpp.i:
-	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.i
-.PHONY : src/Book.cpp.i
-
-src/Book.s: src/Book.cpp.s
-.PHONY : src/Book.s
-
-# target to generate assembly for a file
-src/Book.cpp.s:
-	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.s
-.PHONY : src/Book.cpp.s
-
 src/Conference.obj: src/Conference.cpp.obj
 .PHONY : src/Conference.obj
 
@@ -258,9 +234,6 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... System_Booking_lib
-	@echo ... src/Book.obj
-	@echo ... src/Book.i
-	@echo ... src/Book.s
 	@echo ... src/Conference.obj
 	@echo ... src/Conference.i
 	@echo ... src/Conference.s

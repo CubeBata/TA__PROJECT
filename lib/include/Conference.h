@@ -8,6 +8,7 @@ class Conference{
     size_t max_place;
     str name;
     size_t id;
+    std::set<size_t> attended_users; // Stores IDs (badge codes) of those who came
     std::map<size_t, str> competitors;
     std::map<str, size_t> statuses;  // <status, price>
     bool paying(User &u, const str &status, bool message = false); //
@@ -24,6 +25,7 @@ public:
         const std::map<str, size_t> &statuses,
         const Date &end_registration
     );
+    size_t getId();
     bool places_fulled();
     void setPrice(const str &status, size_t price);
     size_t getPrice(const str &status);
@@ -32,5 +34,7 @@ public:
     std::map<size_t, str> getAllUser();
     void showAll();
     void to_register(User &u, const str &status); //
+    bool checkIn(size_t badge_id, bool message = false);
+    str getCertificate(size_t badge_id);
     ~Conference();
 };
