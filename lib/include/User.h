@@ -3,7 +3,7 @@
 
 class User
 {
-    size_t id;
+    std::map<size_t, size_t> Conference_ID;  // <conference ID, user ID>
     str name;
     size_t age;
     str contact;
@@ -18,17 +18,13 @@ public:
     )
         : name(name), age(age), contact(contact), balance(balance) {}
     size_t getBalance();
-    bool pay(size_t cost, bool message = false);
+    bool pay(size_t price, bool message = false);
     void setBalance(size_t b);
-    size_t getID();
+    size_t getUserIDFromConference(size_t conference);
     str getName();
     size_t getAGE();
-    bool operator<(const User& u);
-    bool operator>(const User& u);
-    bool operator<=(const User& u);
-    bool operator>=(const User& u);
-    bool operator==(const User& u);
-    bool operator!=(const User &u);
+    bool find_conference(size_t conference);
+    void insertConferenceID(size_t conference, size_t userID);
     friend std::ostream &operator<<(std::ostream &os, const User &u);
 };
 

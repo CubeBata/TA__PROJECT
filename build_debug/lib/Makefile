@@ -177,6 +177,30 @@ src/Conference.cpp.s:
 	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.s
 .PHONY : src/Conference.cpp.s
 
+src/Date.obj: src/Date.cpp.obj
+.PHONY : src/Date.obj
+
+# target to build an object file
+src/Date.cpp.obj:
+	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj
+.PHONY : src/Date.cpp.obj
+
+src/Date.i: src/Date.cpp.i
+.PHONY : src/Date.i
+
+# target to preprocess a source file
+src/Date.cpp.i:
+	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.i
+.PHONY : src/Date.cpp.i
+
+src/Date.s: src/Date.cpp.s
+.PHONY : src/Date.s
+
+# target to generate assembly for a file
+src/Date.cpp.s:
+	cd /d E:\OWN\College\3-cource\TA\Practic\Project_TA\build_debug && $(MAKE) $(MAKESILENT) -f lib\CMakeFiles\System_Booking_lib.dir\build.make lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.s
+.PHONY : src/Date.cpp.s
+
 src/Libraries.obj: src/Libraries.cpp.obj
 .PHONY : src/Libraries.obj
 
@@ -240,6 +264,9 @@ help:
 	@echo ... src/Conference.obj
 	@echo ... src/Conference.i
 	@echo ... src/Conference.s
+	@echo ... src/Date.obj
+	@echo ... src/Date.i
+	@echo ... src/Date.s
 	@echo ... src/Libraries.obj
 	@echo ... src/Libraries.i
 	@echo ... src/Libraries.s

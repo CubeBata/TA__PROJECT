@@ -15,7 +15,9 @@ void show(const std::set<T> &container) {
         return;
     }
     std::cout << "{ ";
-    for (int i = 0; i < container.size(); i++) {
-        std::cout << container[i] << (i==container.size()-1?" }\n":", ");
+    size_t i = 0;
+    for (const T& el : container) {
+        std::cout << el << (i==container.size()-1?" }\n":", ");
+        i++;
     }
 }

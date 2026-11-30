@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Book.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Book.cpp.obj.d"
   "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Conference.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Conference.cpp.obj.d"
+  "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Date.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Date.cpp.obj.d"
   "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/Libraries.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/Libraries.cpp.obj.d"
   "E:/OWN/College/3-cource/TA/Practic/Project_TA/lib/src/User.cpp" "lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj" "gcc" "lib/CMakeFiles/System_Booking_lib.dir/src/User.cpp.obj.d"
   )

@@ -1,15 +1,36 @@
 #pragma once 
 #include <User.h>
+#include <Date.h>
 class Conference{
-    std::map<size_t, User *> competitors;
-    size_t cost;
-    bool paying(User &u, bool message = false); //
+    static std::set<size_t> conferences;
+    Date start_conference;
+    Date end_registration;
+    size_t max_place;
+    str name;
+    size_t id;
+    std::map<size_t, str> competitors;
+    std::map<str, size_t> statuses;  // <status, price>
+    bool paying(User &u, const str &status, bool message = false); //
+    void insertANewUser(User &u, const str &status);
+    bool find_status(const str& status);
+    bool find_competitors(size_t id);
+    bool find_conference(size_t id);
+
 public:
-    Conference(size_t cost = 0);
-    void setCost(size_t cost);
-    size_t getCost();
-    std::map<size_t, User*> getAllUser();
-    void insertANewUser(User& u);
+    Conference(
+        const Date &start_conference,
+        const str &name,
+        size_t max_place,
+        const std::map<str, size_t> &statuses,
+        const Date &end_registration
+    );
+    bool places_fulled();
+    void setPrice(const str &status, size_t price);
+    size_t getPrice(const str &status);
+    void setAllPrices(const std::map<str, size_t>& prices);
+    std::map<str, size_t> getAllPrices();
+    std::map<size_t, str> getAllUser();
     void showAll();
-    void to_register(User& u); // 
+    void to_register(User &u, const str &status); //
+    ~Conference();
 };

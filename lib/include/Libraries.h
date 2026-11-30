@@ -9,8 +9,12 @@
 #include <random>
 #include <limits>
 #include <stdexcept>
+#include <chrono>
+#include <ctime>
+#include <iomanip>
 
 using str = std::string;
+using usi = unsigned short int;
 template <typename T> 
 using vec = std::vector<T>;
 size_t random(
